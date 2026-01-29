@@ -1,6 +1,6 @@
 'use client'
 
-import { Image } from '@nextui-org/react'
+import { Image } from '@heroui/react'
 import { BreadcrumbComponent } from '../Breadcrumb/Breadcrumb'
 
 export const Banner = ({
@@ -12,7 +12,7 @@ export const Banner = ({
   title?: string
   image?: string
   description?: string
-  customSection?: JSX.Element
+  customSection?: React.ReactNode
 }) => {
   return (
     <section className="w-full relative h-[24rem] md:h-[28rem]">

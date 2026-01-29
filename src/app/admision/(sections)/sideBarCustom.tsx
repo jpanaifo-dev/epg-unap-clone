@@ -1,4 +1,6 @@
-import { Button, Link } from '@nextui-org/react'
+'use client'
+
+import { Button, Link } from '@heroui/react'
 
 export const SidebarCustom = () => {
   return (

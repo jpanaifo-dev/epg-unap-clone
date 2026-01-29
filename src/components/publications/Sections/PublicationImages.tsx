@@ -1,6 +1,6 @@
 'use client'
 import { IPublicationFileList } from '@/types'
-import { Image } from '@nextui-org/react'
+import { Image } from "@heroui/react"
 // Import Swiper React components
 import { Swiper, SwiperSlide } from 'swiper/react'
 

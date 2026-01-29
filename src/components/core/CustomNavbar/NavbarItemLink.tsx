@@ -1,4 +1,6 @@
-import { NavbarItem, Link as NextUILink } from '@nextui-org/react'
+'use client'
+
+import { NavbarItem, Link as NextUILink } from '@heroui/react'
 import Link from 'next/link'
 
 export const NavbarItemLink = ({

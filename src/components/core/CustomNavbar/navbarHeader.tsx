@@ -11,7 +11,7 @@ import {
   NavbarMenuItem,
   NavbarMenuToggle,
   Button
-} from '@nextui-org/react'
+} from "@heroui/react"
 import Image from 'next/image'
 import {
   IconChevronDown,

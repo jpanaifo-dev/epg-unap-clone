@@ -8,6 +8,7 @@ import { CardSimple } from './CardSimple/CardSimple'
 import MainSection from './MainSection/MainSection'
 import { ShareIcons } from './ShareIcons/ShareIcons'
 import { DownloadButton } from './DownloadButton/DownloadButtton'
+import { Divider } from './Divider/Divider'
 
 export {
   Footer,
@@ -19,5 +20,6 @@ export {
   CardSimple,
   MainSection,
   ShareIcons,
-  DownloadButton
+  DownloadButton,
+  Divider
 }

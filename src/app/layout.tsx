@@ -2,7 +2,8 @@ import './globals.css'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import { Providers } from './providers'
-import { CustomNavbar, Footer } from '@/components'
+import { CustomNavbar } from '@/components/core/CustomNavbar/CustomNavbar'
+import { Footer } from '@/components/core/Footer/Footer'
 
 const inter = Inter({ subsets: ['latin'] })
 

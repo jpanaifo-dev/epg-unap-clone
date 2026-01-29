@@ -1,5 +1,5 @@
 'use client'
-import { Input, Select, SelectItem, Button } from '@nextui-org/react'
+import { Input, Select, SelectItem, Button } from "@heroui/react"
 import { IconSearch } from '@tabler/icons-react'
 
 export default function FilterTeacherSection() {

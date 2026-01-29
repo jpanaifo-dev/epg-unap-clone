@@ -2,7 +2,7 @@
 import { Suspense } from 'react'
 import { CardStaff } from '@/components'
 import { IDirectoryList, IFacultad, IResApi } from '@/types'
-import { Accordion, AccordionItem } from '@nextui-org/react'
+import { Accordion, AccordionItem } from "@heroui/react"
 import { useFilterFromUrl } from '@/hooks'
 
 interface IProps {

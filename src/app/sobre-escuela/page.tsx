@@ -1,4 +1,5 @@
-import { ContactUsSection, InfoEscuelaSection } from '@/components'
+import { ContactUsSection } from '@/components/sobre-escuela/pages/InfoGeneral/contacUsSection'
+import { InfoEscuelaSection } from '@/components/sobre-escuela/pages/InfoGeneral/infoSection'
 import { Metadata } from 'next'
 
 export async function generateMetadata(): Promise<Metadata> {

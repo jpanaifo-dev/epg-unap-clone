@@ -1,11 +1,4 @@
-import ContactUsSection from './contacUsSection'
-import InfoEscuelaSection from './infoSection'
-import HistoriaEscuelaSection from './historiaSection'
-import { RulesSection } from './rulesSection'
-
-export {
-  ContactUsSection,
-  InfoEscuelaSection,
-  HistoriaEscuelaSection,
-  RulesSection
-}
+export { default as ContactUsSection } from './contacUsSection'
+export { default as InfoEscuelaSection } from './infoSection'
+export { default as HistoriaEscuelaSection } from './historiaSection'
+export { RulesSection } from './rulesSection'

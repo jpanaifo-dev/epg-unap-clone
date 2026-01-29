@@ -1,5 +1,5 @@
 'use client'
-import { BreadcrumbItem, Breadcrumbs } from '@nextui-org/react'
+import { BreadcrumbItem, Breadcrumbs } from "@heroui/react"
 import { Icon123, IconArrowRight, IconChevronRight, IconChevronRightPipe } from '@tabler/icons-react'
 import { usePathname } from 'next/navigation'
 
@@ -17,10 +17,7 @@ export const BreadcrumbComponent = () => {
   const pathname = usePathname()
   return (
     <div>
-      <Breadcrumbs aria-label="breadcrumb" separator={
-            <IconChevronRight size={14} color='#DDDCDC' />
-        }
-      >
+      <Breadcrumbs aria-label="breadcrumb" separator="/">
         <BreadcrumbItem
           aria-label="home"
           href="/"
@@ -45,5 +42,5 @@ export const BreadcrumbComponent = () => {
         ))}
       </Breadcrumbs>
     </div>
-  )
+  );
 }

@@ -1,7 +1,6 @@
 import { IResApi, IPublicationList } from '@/types'
 
-import { Divider } from '@nextui-org/react'
-import { MorePublication } from '@/components'
+import { Divider, MorePublication } from '@/components'
 import { fetchPublicationList } from '@/api/portal/publication'
 
 interface IProps {

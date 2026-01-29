@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { Button, Select, SelectItem } from '@nextui-org/react'
+import { Button, Select, SelectItem } from "@heroui/react"
 import type { ISidebarItem } from './ISidebarItem'
 import Link from 'next/link'
 
@@ -11,7 +11,7 @@ interface SidebarProps {
   customSection?: React.ReactNode
 }
 
-export function Sidebar({ items, children, customSection }: SidebarProps) {
+export const Sidebar = ({ items, children, customSection }: SidebarProps) => {
   const [selectedItem, setSelectedItem] = useState<ISidebarItem>(items[0])
   const pathname = usePathname()
 

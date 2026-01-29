@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import { Button, Card, CardFooter, Image } from '@nextui-org/react'
+import { Button, Card, CardFooter, Image } from "@heroui/react"
 import { IconChevronRight } from '@tabler/icons-react'
 import Link from 'next/link'
 

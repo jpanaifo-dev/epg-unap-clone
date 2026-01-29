@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Button } from '@nextui-org/react'
+import { Button } from "@heroui/react"
 import { IconDownload, IconLoader } from "@tabler/icons-react"
 
 interface IProps {

@@ -1,3 +1,5 @@
+'use client'
+
 import { IPublicationFileList } from '@/types'
 import { CardPublication } from '@/components'
 import Image from 'next/image'

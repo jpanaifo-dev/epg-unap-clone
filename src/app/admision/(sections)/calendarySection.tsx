@@ -2,7 +2,7 @@
 import { Downloadable } from '@/components'
 import { IDocument, IResApi } from '@/types'
 import { columns, rows } from '@/utils'
-import { Divider } from '@nextui-org/react'
+import { Divider } from "@heroui/react"
 
 interface IProps {
   documents: IResApi<IDocument>

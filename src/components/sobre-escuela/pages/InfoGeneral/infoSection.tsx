@@ -1,5 +1,5 @@
 'use client'
-import { Image } from '@nextui-org/react'
+import { Image } from "@heroui/react"
 import { IconSchool, IconAward, IconCircleCheck } from '@tabler/icons-react'
 import epg_img from '@/assets/images/epg.webp'
 
@@ -27,7 +27,7 @@ const objetivos = [
   'Contribuir al desarrollo de la región amazónica.'
 ]
 
-export default function InfoEscuelaSection () {
+export function InfoEscuelaSection () {
   return (
     <>
       <section className="mb-8">

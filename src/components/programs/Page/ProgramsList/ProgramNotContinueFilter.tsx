@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 'use client'
 import { useEffect } from 'react'
-import { Select, SelectItem, Selection } from '@nextui-org/react'
+import { Select, SelectItem, Selection } from "@heroui/react"
 import { useProgramTypes, useFilterFromUrl } from '@/hooks'
 import { IProgramType } from '@/types'
 

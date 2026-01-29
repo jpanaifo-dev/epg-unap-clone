@@ -16,7 +16,7 @@ import {
   Input,
   Link,
   Spinner
-} from '@nextui-org/react'
+} from "@heroui/react"
 import {
   IconSearch,
   IconSchool,

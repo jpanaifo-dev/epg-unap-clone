@@ -1,6 +1,6 @@
 'use client'
 // import { useEffect, useState } from 'react'
-import { Button, Link } from '@nextui-org/react'
+import { Button, Link } from "@heroui/react"
 import { IconDownload } from '@tabler/icons-react'
 import { useLogicConvocatorias } from '@/providers/convocatoriaProvider'
 

@@ -1,7 +1,7 @@
 'use client'
-import { Button, Input, Textarea } from '@nextui-org/react'
+import { Button, Input, Textarea } from "@heroui/react"
 
-export default function ContactUsSection() {
+export function ContactUsSection() {
   return (
     <>
       <h3 className="text-lg font-bold mb-4">Contáctanos</h3>

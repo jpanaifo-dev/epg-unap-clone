@@ -1,11 +1,6 @@
-import {
-  Card,
-  CardBody,
-  Image,
-  Chip,
-  CardFooter,
-  Button
-} from '@nextui-org/react'
+'use client'
+
+import { Card, CardBody, Image, Chip, CardFooter, Button } from '@heroui/react'
 import blank from '@/assets/images/blank.png'
 import { IconChevronRight } from '@tabler/icons-react'
 import { IProgramList } from '@/types'

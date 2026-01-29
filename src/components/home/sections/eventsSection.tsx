@@ -1,9 +1,7 @@
 import { IResApi, IPublicationFileList } from '@/types'
 import { fetchPublicationFileList } from '@/api'
 import { CardPublication } from '@/components'
-import { Button, Divider } from '@nextui-org/react'
-import Link from 'next/link'
-import { IconArrowNarrowRight } from '@tabler/icons-react'
+import { SectionHeader } from './SectionHeader'
 import Image from 'next/image'
 
 export const EventSection = async () => {
@@ -32,23 +30,11 @@ export const EventSection = async () => {
   return (
     <section>
       <main className="container section-home">
-        <div className="mb-4 w-full">
-          <h3 className="text-xl xl:text-2xl font-bold pb-7">
-            Nuestros eventos
-          </h3>
-          <Divider />
-          <div className="w-full flex justify-end mt-2">
-            <Button
-              variant="light"
-              color="primary"
-              endContent={<IconArrowNarrowRight size={24} stroke={1} />}
-              as={Link}
-              href="/publicaciones/evento"
-            >
-              Ver todos los eventos
-            </Button>
-          </div>
-        </div>
+        <SectionHeader
+          title="Nuestros eventos"
+          linkHref="/publicaciones/evento"
+          linkText="Ver todos los eventos"
+        />
 
         <div className="grid sm:grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-6">
           {dataList?.results?.length > 0 &&

@@ -7,7 +7,7 @@ import {
   Image,
   ModalHeader,
   ModalFooter
-} from '@nextui-org/react'
+} from "@heroui/react"
 import { useFilterFromUrl } from '@/hooks'
 
 interface IProps {

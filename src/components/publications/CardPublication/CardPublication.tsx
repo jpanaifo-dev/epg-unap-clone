@@ -1,6 +1,8 @@
+'use client'
+
 import React from 'react'
 import { IPublicationFileList } from '@/types'
-import { Button, Card, CardBody, CardFooter, Image } from '@nextui-org/react'
+import { Button, Card, CardBody, CardFooter, Image } from '@heroui/react'
 import Link from 'next/link'
 import { convertDate } from '@/utils'
 import { IconCalendarEvent } from '@tabler/icons-react'
@@ -40,7 +42,6 @@ export const CardPublication = (props: IProps) => {
           removeWrapper
           className="object-cover object-center w-full h-48"
           loading="lazy"
-          placeholder="blur"
         />
         <main className="px-2">
           <section className="flex justify-between">

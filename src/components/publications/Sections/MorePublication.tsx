@@ -1,3 +1,5 @@
+'use client'
+
 import { IPublicationFileList, IPublicationList } from '@/types'
 import { CardPublicationSm } from '@/components'
 

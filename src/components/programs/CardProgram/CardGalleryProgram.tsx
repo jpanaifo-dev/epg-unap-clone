@@ -1,4 +1,5 @@
-'use router'
+'use client'
+
 import {
   Card,
   CardBody,
@@ -7,7 +8,7 @@ import {
   CardFooter,
   Button,
   Tooltip
-} from '@nextui-org/react'
+} from '@heroui/react'
 import { IProgramList } from '@/types'
 import { IconChevronRight } from '@tabler/icons-react'
 import { TooltipContent } from './TooltipContent'

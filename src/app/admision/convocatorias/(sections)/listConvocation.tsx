@@ -1,7 +1,7 @@
 'use client'
 import { useEffect } from 'react'
 import { useConvocatorias } from '@/hooks'
-import { Accordion, AccordionItem, Input, Link } from '@nextui-org/react'
+import { Accordion, AccordionItem, Input, Link } from "@heroui/react"
 export const ListConvocation = () => {
   // const { fetchConvocatorias, convocatorias } = useConvocatorias()
   // useEffect(() => {

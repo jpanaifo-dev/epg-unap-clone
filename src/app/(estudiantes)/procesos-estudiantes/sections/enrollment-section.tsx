@@ -1,6 +1,6 @@
 'use client'
 import image from '@/assets/images/std-sec2.webp'
-import { Image } from '@nextui-org/react'
+import { Image } from "@heroui/react"
 
 export function EnrollmentSection () {
   return (

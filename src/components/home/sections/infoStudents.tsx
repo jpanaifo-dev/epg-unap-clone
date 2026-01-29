@@ -1,5 +1,7 @@
+'use client'
+
 import { MainSection } from '@/components'
-import { Button } from '@nextui-org/react'
+import { Button } from '@heroui/react'
 import { IconArrowNarrowRight } from '@tabler/icons-react'
 import img_student from '@/assets/images/students.png'
 

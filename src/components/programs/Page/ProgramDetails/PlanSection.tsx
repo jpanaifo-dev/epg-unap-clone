@@ -10,7 +10,7 @@ import {
   TableBody,
   TableRow,
   TableCell
-} from '@nextui-org/react'
+} from "@heroui/react"
 import { ContactBar, Downloadable } from '@/components'
 import { IPlanEstudioListApi } from '@/types'
 import Image from 'next/image'

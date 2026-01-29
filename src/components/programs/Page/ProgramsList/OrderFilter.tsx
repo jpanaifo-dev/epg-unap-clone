@@ -1,5 +1,5 @@
 'use client'
-import { Button, ButtonGroup, Select, SelectItem } from '@nextui-org/react'
+import { Button, ButtonGroup, Select, SelectItem } from "@heroui/react"
 import {
   IconSortAscendingLetters,
   IconSortDescendingLetters

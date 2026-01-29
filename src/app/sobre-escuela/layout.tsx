@@ -45,7 +45,7 @@ const items: ISidebarItem[] = [
 export default function LayoutAboutSchool({
   children
 }: {
-  children: JSX.Element
+  children: React.ReactNode
 }) {
   return (
     <>

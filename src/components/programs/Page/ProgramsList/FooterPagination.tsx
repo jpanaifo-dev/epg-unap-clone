@@ -1,5 +1,7 @@
+'use client'
+
 import { IProgramList, IResApi } from '@/types'
-import { Pagination } from '@nextui-org/react'
+import { Pagination } from '@heroui/react'
 
 interface IProps {
   data: IResApi<IProgramList>

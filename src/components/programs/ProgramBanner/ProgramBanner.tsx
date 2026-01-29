@@ -1,7 +1,7 @@
 'use client'
 
 import { IProgramList } from '@/types'
-import { Button, Image } from '@nextui-org/react'
+import { Button, Image } from "@heroui/react"
 import { IconArrowLeft } from '@tabler/icons-react'
 import { useRouter } from 'next/navigation'
 

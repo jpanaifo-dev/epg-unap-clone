@@ -1,6 +1,8 @@
+'use client'
+
 import React from 'react'
 import { IPublicationList } from '@/types'
-import { Card, CardBody, CardFooter } from '@nextui-org/react'
+import { Card, CardBody, CardFooter } from '@heroui/react'
 import Link from 'next/link'
 import { convertYYMMDDtoDDMMYY } from '@/utils'
 

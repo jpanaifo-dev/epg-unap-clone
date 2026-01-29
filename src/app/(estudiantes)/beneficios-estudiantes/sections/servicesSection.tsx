@@ -1,7 +1,9 @@
+'use client'
+
 import carnet from '@/assets/images/students/carnet.webp'
 import ebook from '@/assets/images/students/ebook.webp'
 import email from '@/assets/images/students/email.webp'
-import { Image } from '@nextui-org/react'
+import { Image } from '@heroui/react'
 
 const data = [
   {

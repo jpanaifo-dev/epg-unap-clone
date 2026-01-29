@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, lazy, Suspense } from 'react'
-import { Button, Divider } from '@nextui-org/react'
+import { Button, Divider } from "@heroui/react"
 import { IconArrowNarrowRight } from '@tabler/icons-react'
 import { CardGalleryProgram } from '@/components'
 import Carousel from 'react-multi-carousel'
